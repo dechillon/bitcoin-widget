@@ -23,7 +23,7 @@ See it in action: [https://vodlom.github.io/bitcoin-widget/](https://vodlom.gith
 ### Clone the repository:
 
 ```bash
-git clone https://github.com/vodlom/bitcoin-widget.git
+git clone https://github.com/dechillon/bitcoin-widget.git
 ```
 
 ### Or embed it on your site via `<iframe>`:
