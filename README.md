@@ -16,7 +16,7 @@ It fetches real-time BTC prices in USD and BRL using the CoinGecko API and displ
 
 ## Demo
 
-See it in action: [https://vodlom.github.io/bitcoin-widget/](https://vodlom.github.io/bitcoin-widget/)
+See it in action: [https://vodlom.github.io/bitcoin-widget/](https://dechillon.github.io/bitcoin-widget/)
 
 ## Usage
 
