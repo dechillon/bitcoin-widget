@@ -31,7 +31,7 @@ git clone https://github.com/dechillon/bitcoin-widget.git
 You can embed the widget directly into any webpage using the following HTML:
 
 ```html
-<iframe src="https://vodlom.github.io/bitcoin-widget/" width="350" height="220" style="border:none; overflow:hidden;" loading="lazy"></iframe>
+<iframe src="https://dechillon.github.io/bitcoin-widget/" width="350" height="220" style="border:none; overflow:hidden;" loading="lazy"></iframe>
 ```
 
 You may adjust the `width` and `height` values to fit your layout.
